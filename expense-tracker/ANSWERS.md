@@ -1,7 +1,18 @@
 # Answers
 
 ## 1. How to run
-(copy from README above)
+### 1. Start the backend
+cd backend
+npm install
+node server.js
+
+### 2. Start the frontend (new terminal)
+cd frontend
+npm install
+npm start
+
+### 3. Open browser
+http://localhost:3000
 
 ## 2. Stack choice
 I chose React + Express + JSON file storage because I am actively 
