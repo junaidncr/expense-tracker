@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1779688349026,
+    "description": "Lunch",
+    "amount": 500,
+    "category": "Food",
+    "date": "2026-05-24"
+  },
+  {
+    "id": 1779688405185,
+    "description": "Dinner",
+    "amount": 200,
+    "category": "Beef",
+    "date": "2026-05-25"
+  },
+  {
+    "id": 1779688411626,
+    "description": "Breakfast",
+    "amount": 700,
+    "category": "Bread & Omelette",
+    "date": "2026-05-25"
+  }
+]
