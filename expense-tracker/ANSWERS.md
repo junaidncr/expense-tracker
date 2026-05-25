@@ -6,7 +6,7 @@ cd backend
 npm install
 node server.js
 
-### 2. Start the frontend (new terminal)
+### 2. Start the frontend (new terminal) 
 cd frontend
 npm install
 npm start
